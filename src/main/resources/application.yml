@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: supply-chain-security-ops
+  main:
+    add-command-line-properties: false
+    banner-mode: off
+    log-startup-info: false
+    web-application-type: none
+  datasource:
+    url: jdbc:h2:file:./data/scso;MODE=PostgreSQL;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+  sql:
+    init:
+      mode: always
+
+logging:
+  level:
+    root: WARN
+    com.scso: INFO
+    com.zaxxer.hikari: WARN
+    org.hibernate: WARN
+    org.springframework: WARN

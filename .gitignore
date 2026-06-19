@@ -1,0 +1,17 @@
+target/
+.classpath
+.project
+.settings/
+.vscode/
+.idea/
+*.iml
+*.log
+data/
+cli-output/*
+!cli-output/.gitkeep
+*.db
+*.mv.db
+*.trace.db
+node_modules/
+.DS_Store
+Thumbs.db
