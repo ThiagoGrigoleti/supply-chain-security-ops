@@ -1,0 +1,4 @@
+# Maven wrapper: keep the POSIX launcher LF so it runs on Unix even when
+# core.autocrlf=true; keep the Windows launcher CRLF.
+mvnw      text eol=lf
+mvnw.cmd  text eol=crlf
